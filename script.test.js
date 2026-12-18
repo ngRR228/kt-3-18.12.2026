@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { Book, EBook } = require('./kt-3-18.12.2026/scripts');
+const { Book, EBook } = require('./scripts');
 
 test('Book stores its title and author', () => {
   const book = new Book('Dune', 'Frank Herbert');
